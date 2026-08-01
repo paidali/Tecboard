@@ -1,0 +1,131 @@
+/* aqui no css para fazer é comentário é /*
+é recomendável sempre fazer o reset de tudo
+para você poder formatar como quiser 
+o * antes do colchete é o comando para aplicar a tudo */
+
+/*importação das fontes baixadas
+utilizamos o @font-face*/
+@font-face {
+    font-family: "Unbounded";
+    src: url("../fontes/Unbounded-Bold.ttf"), 
+    format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("../fontes/Poppins-Regular.ttf"), 
+    format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/*reset de margem e recuo*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/**código da cor do fundo preto disponibilizado pelo designer
+#0E1014*/
+body{
+    background-color: #0E1014;
+    color: #FFFFFF; /*para definir cor poderíamos ter definir o parâmetro para várias tags ou até mesmo criar uma classe*/
+}
+
+header img{
+    display: block;
+    margin: 75px 0 0 360px;
+}
+
+h1{
+    font-size: 64px;
+    font-family: "Unbounded", "sans-serif";
+    text-align: center;
+    margin-top: 60px;
+    /*font-weight: bold; defini lá na fonte, não precisa aqui*/
+}
+
+p{
+    font-size: 24px;
+    font-family: "Poppins", "sans-serif";
+    text-align: center;
+    margin: 24px auto 0;
+    width: 792px;
+    /*font-weight: 100;*/
+}
+
+h1 span{
+    color:#9747FF; /*estiliza somente o span do h1... entendeu? tem como especificar para qual eu quero estilizar...*/
+}
+
+a {
+    color:#FFFFFF; /*para links tem que passar a especificação de cor; não basta passar no body*/
+    font-family: "Poppins", "sans-serif";
+    font-size: 24px;
+    text-decoration: none;
+    background-color: #9747FF;
+    width: 340px;
+    height: 66px;
+    display: block;
+    text-align: center;
+    line-height: 66px;
+    border-radius: 36px;
+    margin: 40px auto; /*o comando auto deixa para o navegador colocar no meio!*/
+}
+
+a:hover{
+    background-color: #8233E8;
+    /*efeito hover é quando você passa o mouse em cima e muda de cor*/
+}
+
+section img{
+    display: block;
+    width: 792px;
+    height: 446px;
+    margin: 0 auto;
+}
+
+/*depois de terminar o site na versão desktop é hora de pensar para tablet e celular*/
+/*configuração de tablet:*/
+@media (max-width: 768px) {
+    /*body{
+        background-color: brown;
+    }*/
+    header img{
+        margin: 65px 0 0 60px;
+    }
+
+    p{
+        width: 648px;
+    }
+}
+
+/*configuração de mobile: */
+@media (max-width: 375px) {
+    header img{
+        margin: 32px 0 0 16px;
+    }
+
+    h1{
+        font-size: 40px;
+    }
+
+    p{
+        font-size: 20px;
+        width: 340px;
+    }
+
+    a{
+        font-size: 20px;
+        width: 251px;
+    }
+
+    section img{
+        width: 340px;
+        height: 230px;
+    }
+}
