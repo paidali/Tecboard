@@ -86,26 +86,37 @@ section img{
     display: block;
     width: 792px;
     height: 446px;
-    margin: 0 auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 75px;
 }
 
 /*depois de terminar o site na versão desktop é hora de pensar para tablet e celular*/
-/*configuração de tablet:*/
-@media (max-width: 768px) {
+/*configuração de tablet (ipad air):*/
+@media (max-width: 1024px) {
     /*body{
         background-color: brown;
     }*/
     header img{
         margin: 65px 0 0 60px;
+        width: 120px;
+        max-width: 100%;
+        height: auto;
     }
 
     p{
-        width: 648px;
+        width: 700px;
+    }
+
+    section img{
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 10px;
     }
 }
 
-/*configuração de mobile: */
-@media (max-width: 375px) {
+/*configuração de mobile: (iphone 14 pro max) */
+@media (max-width: 430px) {
     header img{
         margin: 32px 0 0 16px;
     }
